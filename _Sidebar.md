@@ -2,3 +2,5 @@
 - [How To](https://github.com/ZhakalenDk/Oiski.SQL.DatabaseTool/wiki/How-To)
 - **Documentation**
   - [DatabaseTool](https://github.com/ZhakalenDk/Oiski.SQL.DatabaseTool/wiki/DatabaseTool)
+  - [MySetting](https://github.com/ZhakalenDk/Oiski.SQL.DatabaseTool/wiki/MySetting)
+  - [MySettingsCollection](https://github.com/ZhakalenDk/Oiski.SQL.DatabaseTool/wiki/MySettingsCollection)
