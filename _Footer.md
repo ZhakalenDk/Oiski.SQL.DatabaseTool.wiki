@@ -1,1 +1,1 @@
-_**Last Edit was performed the** _15.10.2020_ **by** _Mike Mortensen__
+_© Mike 'Oiski' Mortensen, 2020_
