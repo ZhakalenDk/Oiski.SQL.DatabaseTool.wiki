@@ -1,4 +1,4 @@
-- [Home]()
-- [How To]()
+- [Home](https://github.com/ZhakalenDk/Oiski.SQL.DatabaseTool/wiki)
+- [How To](https://github.com/ZhakalenDk/Oiski.SQL.DatabaseTool/wiki/How-To)
 - **Documentation**
-  - [DatabaseTool]()
+  - [DatabaseTool](https://github.com/ZhakalenDk/Oiski.SQL.DatabaseTool/wiki/DatabaseTool)
