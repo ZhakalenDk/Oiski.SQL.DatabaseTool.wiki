@@ -13,4 +13,4 @@ These are the queries that must be present.
 4. `ProcedureQuery.txt`: _This query should create the stored procedures for the database_
 
 It's **important** to note that these queries must be named exactly like written here and they must be placed inside a folder called `Queries` in the root folder for the application (_In the executing Directory_).
-See the page for the [DatabaseTool]() class for more information.
+See the page for the [DatabaseTool](https://github.com/ZhakalenDk/Oiski.SQL.DatabaseTool/wiki/DatabaseTool) class for more information.
